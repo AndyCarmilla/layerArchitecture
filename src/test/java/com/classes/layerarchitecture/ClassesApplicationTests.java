@@ -1,4 +1,4 @@
-package com.classes.lightarchitecture;
+package com.classes.layerarchitecture;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
